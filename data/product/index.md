@@ -1,30 +1,60 @@
 ---
 title: Product
-created: '2026-04-03T00:00:00.000Z'
-modified: '2026-04-03T00:00:00.000Z'
+created: '2026-03-31T00:00:00.000Z'
+modified: '2026-04-06T00:00:00.000Z'
 tags:
   - product
   - planning
 order: 2
 ---
-# Product
+# Product — Bible Way
 
-Premium candy bars, honest ingredients, direct to your door.
+Bible Way is a B2C Bible reading app for iOS, Android, and web. The core insight: the Bible is one unified story, not 66 separate books. We help readers see the thread.
 
-ChocoBar Co is a DTC candy brand that sells individual bars, variety packs, and build-your-own subscription boxes through our online store. We source single-origin cocoa and use real ingredients — no palm oil, no artificial flavors, no compromises.
+## What We're Building
 
-## What's Inside
+- **Bible Way app** — iOS + Android app with story-first reading plans, cross-reference context, highlights, notes, and offline access
+- **bible-way.com** — Marketing site + web reader
+- **Admin panel** — Internal dashboard (separate app) for managing content, users, analytics
+- **Assets** — Brand assets, screenshots, podcast materials
 
-- <a data-wiki-link="true" data-page-name="Product Catalog" href="#page:catalog" class="wiki-link">Product Catalog</a> — Our full lineup with pricing and status
-- <a data-wiki-link="true" data-page-name="Packaging Designer" href="#page:packaging-designer" class="wiki-link">Packaging Designer</a> — Interactive tool for previewing bar wrapper designs
+## Product Vision
 
-## Source Code
+"The Bible is one story. Bible Way gives you the thread."
 
-Our e-commerce storefront is linked to this section — look for the orange GitBranch icon on the Product folder in the sidebar. The store is built on Next.js + Shopify and the repo contains all frontend code, API integrations, and checkout flows.
+Every feature decision should answer: *does this help someone see the Bible as a unified narrative?*
 
-## Product Principles
+## Target Users
 
-- **Taste first** — if it doesn't taste amazing, it doesn't ship
-- **Radical transparency** — every ingredient sourced, every origin named
-- **Accessible premium** — $4–6 price point, not $12 artisan pricing
-- **Subscription-native** — recurring revenue through build-your-own boxes
+- Christians 18–45 who feel lost in the Bible or don't understand how it connects
+- First-time readers who don't know where to start
+- Experienced churchgoers who know individual stories but have never seen The Story
+- Small groups and churches looking for a guided study tool
+
+## Differentiators vs. Competitors (YouVersion, Logos, etc.)
+
+| Feature | Bible Way | YouVersion | Logos |
+|---------|-----------|------------|-------|
+| Story-first reading plans | Yes | No | No |
+| Narrative arc context per passage | Yes | No | No |
+| Price | Freemium (TBD) | Free | $$$$ |
+| Complexity | Simple | Medium | High |
+| Target user | Everyday reader | Everyone | Power users |
+
+## Current Status
+
+- App: In development (iOS + Android)
+- Website: In development
+- Marketing assets: App Store listings and landing page copy complete (April 2026)
+- App Store submission: Pending (blocked on dev timeline)
+
+## Open Questions (Founder Input Needed)
+
+1. **Pricing model** — Freemium vs. subscription vs. one-time purchase? What features are behind paywall?
+2. **Launch date** — When is app ready for App Store submission?
+3. **MVP feature set** — What ships at launch vs. post-launch?
+
+## Pages
+
+- [[Roadmap]] — Feature roadmap and release timeline
+- [[Product Catalog]] — Feature list and status

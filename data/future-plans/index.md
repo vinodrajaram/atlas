@@ -1,7 +1,7 @@
 ---
 title: Future Plans
 created: '2026-04-05T18:56:45.162Z'
-modified: '2026-04-05T18:57:55.017Z'
+modified: '2026-04-05T21:10:00.341Z'
 tags: []
 ---
 # Future Plans
@@ -10,7 +10,8 @@ tags: []
     
 -   20$: Bring your own agent (need for docker)
     
--   30$+<Usage>: We handle everything.
+-   30$+: We handle everything.
     
-
 -   Bring your own git, configure everything.
+    
+-   Org
