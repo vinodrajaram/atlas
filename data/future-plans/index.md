@@ -1,7 +1,7 @@
 ---
 title: Future Plans
 created: '2026-04-05T18:56:45.162Z'
-modified: '2026-04-05T21:10:00.341Z'
+modified: '2026-04-06T11:59:15.482Z'
 tags: []
 ---
 # Future Plans
@@ -15,3 +15,5 @@ tags: []
 -   Bring your own git, configure everything.
     
 -   Org
+    
+-   code viewer

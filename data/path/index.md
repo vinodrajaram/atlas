@@ -1,7 +1,7 @@
 ---
 title: Path
 created: '2026-04-04T19:18:49.813Z'
-modified: '2026-04-05T18:56:34.798Z'
+modified: '2026-04-06T09:33:55.561Z'
 tags: []
 ---
 # Path
@@ -42,4 +42,5 @@ I'm just overwhelmed and very thankful for the internet. Just a week ago i start
     
 -   working on Issues
     
--
+
+## Day 3
