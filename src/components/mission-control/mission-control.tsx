@@ -721,7 +721,7 @@ Choose an appropriate department. Pick a descriptive emoji. Make the body a comp
             <textarea
               value={nlInput}
               onChange={(e) => setNlInput(e.target.value)}
-              placeholder="I need an agent that monitors Hacker News for GPU-related posts and writes thoughtful comments linking to our blog posts..."
+              placeholder="I need an agent that monitors earnings calls for my coverage universe and flags any M&A commentary or strategic review language..."
               className="w-full h-28 text-[13px] bg-muted/30 border border-border/50 rounded-lg px-3 py-2 resize-none focus:outline-none focus:ring-1 focus:ring-ring placeholder:text-muted-foreground/40"
               disabled={nlGenerating}
               autoFocus

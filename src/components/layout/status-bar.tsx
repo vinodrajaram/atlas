@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useCallback, useRef } from "react";
 import { GitBranch, RefreshCw, Check, CloudDownload, Star } from "lucide-react";
-import { useAtlasUpdate } from "@/hooks/use-cabinet-update"; // hook filename unchanged
+import { useCabinetUpdate as useAtlasUpdate } from "@/hooks/use-cabinet-update";
 import { useEditorStore } from "@/stores/editor-store";
 import { useTreeStore } from "@/stores/tree-store";
 import { useAppStore } from "@/stores/app-store";
