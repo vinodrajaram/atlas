@@ -53,3 +53,4 @@ data/**
 
 # stray build artifacts
 data/.agents/.library/.next/
+.gstack/
