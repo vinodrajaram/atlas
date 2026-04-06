@@ -2,13 +2,13 @@
 
 import { useEffect, useState, useCallback, useRef } from "react";
 import { GitBranch, RefreshCw, Check, CloudDownload, Star } from "lucide-react";
-import { useCabinetUpdate } from "@/hooks/use-cabinet-update";
+import { useAtlasUpdate } from "@/hooks/use-cabinet-update"; // hook filename unchanged
 import { useEditorStore } from "@/stores/editor-store";
 import { useTreeStore } from "@/stores/tree-store";
 import { useAppStore } from "@/stores/app-store";
 
 const DISCORD_SUPPORT_URL = "https://discord.com/invite/rxd8BYnN";
-const GITHUB_REPO_URL = "https://github.com/hilash/cabinet";
+const GITHUB_REPO_URL = "https://github.com"; // placeholder — update with Atlas repo URL
 const GITHUB_STATS_URL = "/api/github/repo";
 const GITHUB_STARS_FALLBACK = 244;
 
@@ -51,7 +51,7 @@ export function StatusBar() {
   const [pulling, setPulling] = useState(false);
   const [githubStars, setGithubStars] = useState(GITHUB_STARS_FALLBACK);
   const didAutoPullRef = useRef(false);
-  const { update } = useCabinetUpdate();
+  const { update } = useAtlasUpdate();
 
   const fetchGitStatus = async () => {
     try {
@@ -200,7 +200,7 @@ export function StatusBar() {
           <button
             onClick={() => setSection({ type: "settings" })}
             className="flex items-center gap-1 rounded-md px-1.5 py-0.5 text-blue-500 hover:bg-muted hover:text-foreground transition-colors"
-            title={`Cabinet ${update.latest.version} is available`}
+            title={`Atlas ${update.latest.version} is available`}
           >
             <CloudDownload className="h-3 w-3" />
             Update {update.latest.version} available
@@ -239,7 +239,7 @@ export function StatusBar() {
           href={GITHUB_REPO_URL}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Open the Cabinet GitHub repository to contribute"
+          aria-label="Open the Atlas GitHub repository to contribute"
           title="Contribute on GitHub"
           className="inline-flex items-center gap-1.5 rounded-full border border-border bg-muted/55 px-2.5 py-1 transition-all hover:-translate-y-px hover:border-foreground/15 hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60 focus-visible:ring-offset-1"
         >
@@ -252,7 +252,7 @@ export function StatusBar() {
           href={GITHUB_REPO_URL}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`Star Cabinet on GitHub (${formatGithubStars(githubStars)} stars)`}
+          aria-label={`Star Atlas on GitHub (${formatGithubStars(githubStars)} stars)`}
           title={`Star on GitHub (${formatGithubStars(githubStars)} stars)`}
           className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/20 bg-amber-500/10 px-2.5 py-1 text-amber-700 transition-all hover:-translate-y-px hover:border-amber-500/35 hover:bg-amber-500/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60 focus-visible:ring-offset-1 dark:text-amber-300"
         >

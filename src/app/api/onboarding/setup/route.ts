@@ -134,12 +134,13 @@ export async function POST(req: NextRequest) {
     }
 
     const channelDescriptions: Record<string, string> = {
-      general: "Company-wide announcements and discussion",
-      leadership: "Strategic planning and goal setting",
-      marketing: "Marketing campaigns, content, and SEO",
-      content: "Content creation, editing, and review",
-      sales: "Lead generation, outreach, and deals",
-      engineering: "Technical work and code quality",
+      general: "Team-wide announcements and discussion",
+      coverage: "Coverage universe updates, deal intelligence, and sector news",
+      deals: "Active mandates, pipeline, and deal execution",
+      credit: "Credit monitoring, loan portfolio, and covenant alerts",
+      compliance: "KYC, AML, regulatory updates, and conflict checks",
+      research: "Market updates, comps, and sector research",
+      leadership: "Strategic planning and senior management",
     };
 
     const channels = Array.from(channelMembers.entries()).map(

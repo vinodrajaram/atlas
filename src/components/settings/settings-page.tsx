@@ -393,7 +393,7 @@ export function SettingsPage() {
           )}
 
           {tab === "updates" && !update && updateLoading && (
-            <p className="text-[13px] text-muted-foreground">Checking for Cabinet updates...</p>
+            <p className="text-[13px] text-muted-foreground">Checking for Atlas updates...</p>
           )}
 
           {/* Providers Tab */}
@@ -495,8 +495,8 @@ export function SettingsPage() {
                 <h3 className="text-[14px] font-semibold mb-3">About</h3>
                 <div className="space-y-2 text-[13px] text-muted-foreground">
                   <p>
-                    <span className="font-medium text-foreground">Cabinet</span>{" "}
-                    — AI-first Company OS
+                    <span className="font-medium text-foreground">Atlas</span>{" "}
+                    — AI-powered banker&apos;s workspace
                   </p>
                   <p>Version 0.1.0</p>
                   <p className="flex items-center gap-1.5">
@@ -683,7 +683,7 @@ export function SettingsPage() {
                         <div>
                           <p className="text-[13px] font-medium">Browser Push</p>
                           <p className="text-[11px] text-muted-foreground">
-                            Instant alerts when Cabinet tab is open or PWA installed
+                            Instant alerts when Atlas tab is open or PWA installed
                           </p>
                         </div>
                       </div>

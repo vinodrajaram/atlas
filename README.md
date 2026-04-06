@@ -1,237 +1,109 @@
-<p align="center">
-  <img src="assets/cabinet-wordmark.svg" alt="cabinet /ˈkab.ɪ.nət/" width="920">
-</p>
+# 🏦 Atlas
 
-<p align="center">
-  <img src="https://runcabinet.com/demo.gif" alt="Cabinet demo" width="900">
-</p>
+**Your AI-powered banker's workspace.**
 
-<h1 align="center">🗄️ Cabinet</h1>
+Atlas is an AI-first knowledge base for investment banking teams at large financial institutions. Deal intelligence, meeting prep, credit monitoring, and market updates — all driven by AI agents that run on a schedule and know your coverage universe.
 
-<p align="center">
-  <strong>Your knowledge base. Your AI team.</strong><br />
-  <sub>🗂️ Files on disk &nbsp;•&nbsp; 📁 AI workspaces &nbsp;•&nbsp; 🧠 Agents with memory</sub>
-</p>
-
-<p align="center">
-  The AI-first startup OS where everything lives as markdown files on disk. No database. No vendor lock-in. Self-hosted. Your data never leaves your machine.
-</p>
-
-<p align="center">
-  Built by Hila Shmuel, former Engineering Manager at Apple — now building Cabinet in public, with the open-source community.
-</p>
-
-<p align="center">
-  <a href="https://x.com/HilaShmuel" target="_blank" rel="noopener noreferrer">@HilaShmuel</a>&nbsp; • &nbsp;
-  <a href="https://runcabinet.com" target="_blank" rel="noopener noreferrer">runcabinet.com</a>&nbsp; • &nbsp;
-  <a href="mailto:hi@runcabinet.com" target="_blank" rel="noopener noreferrer">hi@runcabinet.com</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hilash/cabinet/stargazers" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/github/stars/hilash/cabinet?style=for-the-badge&logo=github&logoColor=white&label=Star%20the%20vision%20%F0%9F%98%8D%F0%9F%8C%9F&labelColor=4b4b4b&color=f5b301" alt="Star Cabinet on GitHub" valign="middle">
-  </a>&nbsp;
-  <a href="https://discord.gg/rxd8BYnN" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=4b4b4b" alt="Join the Discord" valign="middle">
-  </a>&nbsp;
-  <a href="https://runcabinet.com/waitlist" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F%20Cabinet-Cloud%20Waitlist-55c938?style=for-the-badge&labelColor=4b4b4b" alt="Cabinet Cloud Waitlist" valign="middle">
-  </a>
-</p>
+Forked from [Cabinet](https://github.com/hilash/cabinet) by Hila Shmuel. Built for client-facing bankers: investment bankers, corporate bankers, and commercial bankers.
 
 ---
 
-## From zero to AI team in 2 minutes
+## The Problem
+
+Investment bankers lose hours every day to manual prep work:
+- Re-reading old emails before client calls
+- Manually scanning for M&A news in their coverage universe
+- Copy-pasting market data into pitchbook templates
+- Chasing down KYC refresh deadlines
+
+And every new Claude session forgets everything — your clients, your deals, your coverage sectors. You re-explain the same context again and again.
+
+## The Solution
+
+One knowledge base. AI agents that remember everything. Scheduled jobs that compound. Your coverage universe stays current while you focus on the relationship.
+
+```
+clients/     → Client profiles, relationship history, open items
+deals/       → Active mandates, pitchbooks, due diligence
+coverage/    → Sector intelligence, earnings summaries, deal log
+credit/      → Facility summaries, covenant monitoring, watchlist
+research/    → Daily market briefs, comps, precedent transactions
+meetings/    → Auto-generated prep docs for every client call
+pipeline/    → Live deal pipeline, weekly report, tombstones
+compliance/  → KYC schedules, regulatory digest, conflict checks
+```
+
+## Your AI Banking Team
+
+Atlas ships with 8 pre-built banking agents:
+
+| Agent | Role | Schedule |
+|---|---|---|
+| 📡 Deal Intelligence | Scans M&A news, filings, and sector updates | Daily 6 AM |
+| 📋 Meeting Prep | Auto-briefs before every client interaction | On demand |
+| 📊 Market Update | Rates, spreads, sector performance, macro | Daily 6:30 AM |
+| 🔎 Credit Monitor | Covenant compliance, ratings, financial alerts | Daily 7 AM |
+| 📐 Pitch Researcher | Comps, precedents, market data for pitchbooks | On demand |
+| 🏗️ Pipeline Tracker | Deal pipeline, mandate status, weekly report | Weekly Fri 4 PM |
+| 🛡️ Compliance Officer | KYC refresh, AML monitoring, regulatory digest | Daily + Weekly |
+| 📈 Earnings Monitor | Earnings call summaries for coverage universe | Post-earnings |
+
+## Get Started
+
+**Requirements:** Node.js 20+, Claude Code CLI (`npm install -g @anthropic-ai/claude-code`)
 
 ```bash
-npx create-cabinet@latest
-cd cabinet
+git clone <this-repo> atlas
+cd atlas
+npm install
 npm run dev:all
 ```
 
-Open [http://localhost:3000](http://localhost:3000). The onboarding wizard builds your custom AI team in 5 questions.
+Open [http://localhost:3000](http://localhost:3000). The onboarding wizard will ask:
+1. Your institution name and role
+2. Coverage universe / sectors
+3. Primary deal types (M&A, ECM, DCM, etc.)
+4. Team size
 
----
-
-## The problem
-
-Every time you start a new Claude session, it forgets everything. Your project context, your decisions, your research — gone. Scattered docs in Notion. AI sessions with no memory. Manual copy-paste between tools.
-
-## The solution
-
-One knowledge base. AI agents that remember everything. Scheduled jobs that compound. Your team grows while you sleep.
-
-> If it feels like enterprise workflow software, it's wrong. If it feels like watching a team work, it's right.
-
----
-
-## Philosophy
-
-Cabinet is built around a few principles that we think matter deeply for the future of AI + data tools:
-
-- **Yours** — Your data stays yours: local, visible, and portable. It’s not trapped inside a particular AI provider’s system with no clean way to get it out. You stay in control of your information.
-- **Git everything** — Memory should have history. You should be able to inspect changes, revert mistakes, audit how knowledge evolves, and treat your AI system like the important infrastructure it is.
-- **BYOAI** — Bring your own AI. Cabinet should work with Claude, Codex, OpenCode, local models, and whatever comes next, without forcing your knowledge into a single provider’s ecosystem.
-- **KISS** — Keep it simple, stupid. AI tools should be understandable, inspectable, and hackable. We prefer plain files, clear behavior, and systems that developers can actually reason about.
-- **Security** — We care deeply about security. If AI is going to work with your documents, research, plans, and internal context, the system should minimize surprise, reduce unnecessary exposure, and make trust a design requirement rather than an afterthought.
-- **Self-hosted** — If AI is going to hold your context, plans, research, and operating memory, it should run in an environment you control.
-
-## Everything you need. Nothing you don't.
-
-| Feature | What it does |
-|---|---|
-| **WYSIWYG + Markdown** | Rich text editing with Tiptap. Tables, code blocks, slash commands. |
-| **AI Agents** | Each has goals, skills, scheduled jobs. Watch them work like a real team. |
-| **Scheduled Jobs** | Cron-based agent automation. Reddit scout every 6 hours. Weekly reports on Monday. |
-| **Embedded HTML Apps** | Drop an `index.html` in any folder — it renders as an iframe. Full-screen mode. |
-| **Web Terminal** | Full Claude Code terminal in the browser. xterm.js + node-pty. |
-| **File-Based Everything** | No database. Markdown on disk. Your data is always yours, always portable. |
-| **Git-Backed History** | Every save auto-commits. Full diff viewer. Restore any page to any point in time. |
-| **Missions & Tasks** | Break goals into missions. Track progress with Kanban boards. |
-| **Internal Chat** | Built-in team channels. Agents and humans communicate. |
-| **Full-Text Search** | Cmd+K instant search across all pages. Fuzzy matching. |
-| **PDF & CSV Viewers** | First-class support for PDFs and spreadsheets. |
-| **Dark/Light Mode** | Theme toggle. Dark mode by default. |
-
----
-
-## Ship HTML apps inside your knowledge base
-
-This is the biggest difference between Cabinet and tools like Obsidian or Notion. Drop an `index.html` in any directory — it renders as an embedded app. Full-screen mode with sidebar auto-collapse. AI-generated apps written directly into your KB. Version controlled via git. No build step.
-
----
-
-## Not another note-taking app
-
-| Feature | Cabinet | Obsidian | Notion |
-|---|---|---|---|
-| AI agent orchestration | Yes | No | No |
-| Scheduled cron jobs | Yes | No | No |
-| Embedded HTML apps | Yes | No | No |
-| Web terminal | Yes | No | No |
-| Self-hosted, files on disk | Yes | Yes | No |
-| No database / no lock-in | Yes | Yes | No |
-| Git-backed version history | Yes | Via plugin | No |
-| WYSIWYG + Markdown | Yes | Yes | Yes |
-
----
-
-## Hire your AI team in 5 questions
-
-Cabinet ships with 20 pre-built agent templates. Each has a role, recurring jobs, and a workspace in the knowledge base.
-
-| Department | Agents |
-|---|---|
-| **Leadership** | CEO, COO, CFO, CTO |
-| **Product** | Product Manager, UX Designer |
-| **Marketing** | Content Marketer, SEO Specialist, Social Media, Growth Marketer, Copywriter |
-| **Engineering** | Editor, QA Agent, DevOps Engineer |
-| **Sales & Support** | Sales Agent, Customer Success |
-| **Analytics** | Data Analyst |
-| **Operations** | People Ops, Legal Advisor, Researcher |
-
----
-
-## How it works
-
-1. **Install & Run** — One command. Next.js + daemon start.
-2. **Answer 5 Questions** — Cabinet builds your custom AI team.
-3. **Watch Your Team Work** — Agents create missions, write content, scout Reddit, file reports.
-4. **Knowledge Compounds** — Every agent run, every edit adds to the KB. Context builds over time.
-
----
+Atlas builds your custom AI team in under a minute.
 
 ## Architecture
 
+Built on [Cabinet](https://github.com/hilash/cabinet)'s foundation:
+
+- **No database** — everything is markdown files on disk, git-backed
+- **Next.js 16 + TypeScript + Tailwind + shadcn/ui**
+- **Daemon process** — WebSocket + cron scheduler + agent executor (`server/cabinet-daemon.ts`)
+- **AI via Claude Code** — agents run `claude -p` headless with your KB as context
+- **Self-hosted** — your client data never leaves your machine
+
 ```
-cabinet/
-  src/
-    app/api/         -> Next.js API routes
-    components/      -> React components (sidebar, editor, agents, jobs, terminal)
-    stores/          -> Zustand state management
-    lib/             -> Storage, markdown, git, agents, jobs
-  server/
-    cabinet-daemon.ts -> WebSocket + job scheduler + agent executor
-  data/
-    .agents/.library/ -> 20 pre-built agent templates
-    getting-started/  -> Default KB page
+src/
+  app/api/          → Next.js API routes
+  components/       → React components (sidebar, editor, agents, terminal)
+  stores/           → Zustand state management
+  lib/              → Storage, git, agents, jobs
+server/
+  cabinet-daemon.ts → WebSocket + job scheduler + agent executor
+data/               → Knowledge base (clients, deals, coverage, credit, etc.)
 ```
-
-**Tech stack:** Next.js 16, TypeScript, Tailwind CSS, shadcn/ui, Tiptap, Zustand, xterm.js, node-cron
-
----
-
-## Requirements
-
-- **Node.js** 20+
-- **Claude Code CLI** (`npm install -g @anthropic-ai/claude-code`)
-- macOS or Linux (Windows via WSL)
-
-## Configuration
-
-```bash
-cp .env.example .env.local
-```
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `KB_PASSWORD` | _(empty)_ | Password to protect the UI. Leave empty for no auth. |
-| `DOMAIN` | `localhost` | Domain for the app. |
 
 ## Commands
 
 ```bash
 npm run dev          # Next.js dev server (port 3000)
-npm run dev:daemon   # Terminal + job scheduler (port 3001)
-npm run dev:all      # Both servers
+npm run dev:daemon   # Job scheduler + terminal server (port 3001)
+npm run dev:all      # Both
 npm run build        # Production build
-npm run start        # Production mode (both servers)
 ```
 
----
+## Philosophy
 
-## Ready to build your AI team?
-
-Cabinet is free, open source, and self-hosted. Your data never leaves your machine.
-
-```bash
-npx create-cabinet my-startup
-```
-
-[Get Started](https://runcabinet.com) | <a href="https://github.com/hilash/cabinet/stargazers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/hilash/cabinet?label=GitHub%20Stars&logo=github&color=f5b301" alt="GitHub Stars" valign="middle"></a>
+- **Your data, your machine** — client files, deal notes, credit memos never leave your environment
+- **Git-backed everything** — full audit trail of every change to every document
+- **BYOAI** — bring your own Claude API key, works with any model
+- **Files on disk** — grep your KB, back it up, version it, inspect it
 
 ---
 
-## Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for breaking changes, or follow the full release history on the [documentation site](https://runcabinet.com).
-
-## Community
-
-Questions, ideas, feedback, screenshots, wild experiments — bring them to the [Discord](https://discord.gg/rxd8BYnN). That’s where the Cabinet community hangs out and where a lot of the product direction gets shaped in real time.
-
----
-
-## Contributing
-
-Cabinet is moving fast right now. We’d love thoughtful contributors who want to help shape it early.
-
-If you’re thinking about opening a PR, please start by joining the [Discord](https://discord.gg/rxd8BYnN) and talking with Hila before coding. Hila is Cabinet’s builder, and that early sync helps us keep the roadmap coherent while the product is still evolving rapidly.
-
-Once the direction is aligned, open your PR on [GitHub](https://github.com/hilash/cabinet). The goal is not gatekeeping — it’s making sure your energy goes into work that has a clear path to landing and shipping.
-
----
-
-MIT License
-
----
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=hilash%2Fcabinet&type=date&legend=top-left" target="_blank" rel="noopener noreferrer">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hilash/cabinet&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=hilash/cabinet&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=hilash/cabinet&type=date&legend=top-left" />
- </picture>
-</a>
+*Atlas — forked from [Cabinet](https://github.com/hilash/cabinet) (MIT). Adapted for investment banking workflows.*

@@ -25,8 +25,8 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Cabinet",
-  description: "AI-first knowledge base and startup OS",
+  title: "Atlas",
+  description: "AI-powered banker's workspace — your knowledge base, your AI team",
 };
 
 export default function RootLayout({

@@ -138,7 +138,7 @@ export function Sidebar() {
   const [openingDataDir, setOpeningDataDir] = useState(false);
   const [sidebarWidth, setSidebarWidth] = useState(() => {
     if (typeof window === "undefined") return SIDEBAR_DEFAULT_WIDTH;
-    const storedWidth = window.localStorage.getItem("cabinet-sidebar-width");
+    const storedWidth = window.localStorage.getItem("atlas-sidebar-width");
     const parsedWidth = storedWidth ? Number(storedWidth) : NaN;
     return Number.isFinite(parsedWidth)
       ? clamp(parsedWidth, SIDEBAR_MIN_WIDTH, SIDEBAR_MAX_WIDTH)
@@ -148,7 +148,7 @@ export function Sidebar() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    window.localStorage.setItem("cabinet-sidebar-width", String(sidebarWidth));
+    window.localStorage.setItem("atlas-sidebar-width", String(sidebarWidth));
   }, [sidebarWidth]);
 
   useEffect(() => {
@@ -268,10 +268,10 @@ export function Sidebar() {
         <div className="flex items-center justify-between px-4 py-3">
           <div className="flex items-center gap-2">
             <span
-              className="text-[22px] italic tracking-[-0.01em] text-foreground"
-              style={{ fontFamily: "var(--font-logo), Georgia, serif" }}
+              className="text-[22px] font-semibold tracking-[-0.01em] text-foreground"
+              style={{ fontFamily: "Georgia, serif" }}
             >
-              cabinet
+              Atlas
             </span>
           </div>
           <Button

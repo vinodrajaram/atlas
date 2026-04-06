@@ -1,28 +1,29 @@
 ---
-title: Getting Started
-created: '2026-03-21T00:00:00.000Z'
-modified: '2026-04-06T12:36:51.000Z'
+title: Welcome to Atlas
+icon: 🏦
+created: '2026-04-06T00:00:00.000Z'
+modified: '2026-04-06T00:00:00.000Z'
 tags:
   - guide
   - onboarding
 order: 1
 ---
-# Welcome to Cabinet
+# Welcome to Atlas
 
-The AI-first knowledge base and startup OS — shared memory between humans and AI agents.
+Your AI-powered banker's workspace. Everything lives as files on disk — client profiles, deal notes, credit memos, meeting briefs, market updates — and a team of AI agents works alongside you to keep it all current.
 
-No, we're not gonna spam your tokens. Built by team of ex-Apple engineers with security background, we want to Help you Execute at MAX level, without fluff and clean install.
+## Your Knowledge Base
 
-We have 2 parts:
-
--   Knowledge Base - the brain. AI agents without memory of your projects are useless. Our point is that everything should be in the KB. you can put HTML apps, MD, pdfs - any files and apps you need for your website. Admin panel, iframes,.. the Knowledge Base is alive, kicking and your one stop shop!
-    
--   World Class AI agents - you can time jobs, heartbeats. you have catalog of B2B and B2C plays and recommendation and well safe plays out of the box
-    
-
-## What's Here
-
-<table class="border-collapse w-full" style="min-width: 50px;"><colgroup><col style="min-width: 25px;"><col style="min-width: 25px;"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Section</p></th><th colspan="1" rowspan="1"><p>What It Contains</p></th></tr><tr><td colspan="1" rowspan="1"><p><a target="_blank" rel="noopener noreferrer nofollow" class="wiki-link" href="#page:product">Product</a></p></td><td colspan="1" rowspan="1"><p>Product formulation, roadmap, and archive of earlier drafts</p></td></tr><tr><td colspan="1" rowspan="1"><p><a target="_blank" rel="noopener noreferrer nofollow" class="wiki-link" href="#page:market">Market</a></p></td><td colspan="1" rowspan="1"><p>Competitors, market landscape, and target segments</p></td></tr><tr><td colspan="1" rowspan="1"><p><a target="_blank" rel="noopener noreferrer nofollow" class="wiki-link" href="#page:people">People</a></p></td><td colspan="1" rowspan="1"><p>CRM — team, advisors, investors, industry contacts, customers</p></td></tr><tr><td colspan="1" rowspan="1"><p><a target="_blank" rel="noopener noreferrer nofollow" class="wiki-link" href="#page:research">Research</a></p></td><td colspan="1" rowspan="1"><p>GPU hardware specs, technical deep dives, validation work</p></td></tr><tr><td colspan="1" rowspan="1"><p><a target="_blank" rel="noopener noreferrer nofollow" class="wiki-link" href="#page:presentations">Presentations</a></p></td><td colspan="1" rowspan="1"><p>Pitch decks and presentation materials</p></td></tr><tr><td colspan="1" rowspan="1"><p><a target="_blank" rel="noopener noreferrer nofollow" class="wiki-link" href="#page:operations">Operations</a></p></td><td colspan="1" rowspan="1"><p>Fundraising, legal, hiring (as needed)</p></td></tr></tbody></table>
+| Folder | What lives here |
+|---|---|
+| `clients/` | Client profiles, relationship history, KYC status, contact maps |
+| `deals/` | Active deal files, pitchbooks, CIMs, due diligence |
+| `coverage/` | Industry coverage universe, earnings summaries, deal log |
+| `credit/` | Credit memos, facility summaries, covenant monitoring, watchlist |
+| `research/` | Daily market updates, sector reports, comps databases |
+| `meetings/` | Meeting prep briefs, call notes, follow-up action items |
+| `pipeline/` | Deal pipeline, mandate tracker, tombstones |
+| `compliance/` | KYC files, regulatory digest, conflict checks |
 
 ## Features
 
